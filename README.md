@@ -32,33 +32,33 @@ The image is rendered live from the keyless endpoint, so it follows the central 
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-12-01 by Bank of England — 23 rates. Updated 2026-12-03.</summary>
+<summary>Table as text: published 2026-12-02 by Bank of England — 23 rates. Updated 2026-12-04.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
-| GBP | AUD | reference | 1.9629 |
-| GBP | CAD | reference | 1.8566 |
-| GBP | CHF | reference | 1.1025 |
-| GBP | CNY | reference | 8.6823 |
-| GBP | DKK | reference | 8.9547 |
-| GBP | EUR | reference | 1.1982 |
-| GBP | HKD | reference | 10.211 |
-| GBP | ILS | reference | 4.2318 |
-| GBP | INR | reference | 120.5155 |
-| GBP | JPY | reference | 208.7998 |
-| GBP | KRW | reference | 1729.5256 |
-| GBP | MYR | reference | 5.3845 |
-| GBP | NOK | reference | 12.7803 |
+| GBP | AUD | reference | 1.9611 |
+| GBP | CAD | reference | 1.8531 |
+| GBP | CHF | reference | 1.1058 |
+| GBP | CNY | reference | 8.6782 |
+| GBP | DKK | reference | 8.967 |
+| GBP | EUR | reference | 1.1999 |
+| GBP | HKD | reference | 10.208 |
+| GBP | ILS | reference | 4.2528 |
+| GBP | INR | reference | 121.1176 |
+| GBP | JPY | reference | 209.4826 |
+| GBP | KRW | reference | 1727.4288 |
+| GBP | MYR | reference | 5.4225 |
+| GBP | NOK | reference | 12.7987 |
 | GBP | NZD | reference | 2.3997 |
-| GBP | PLN | reference | 5.3216 |
-| GBP | SAR | reference | 4.8898 |
-| GBP | SEK | reference | 13.4089 |
-| GBP | SGD | reference | 1.6839 |
-| GBP | THB | reference | 44.204 |
-| GBP | TRY | reference | 66.231 |
-| GBP | TWD | reference | 42.8895 |
-| GBP | USD | reference | 1.3028 |
-| GBP | ZAR | reference | 22.6836 |
+| GBP | PLN | reference | 5.3185 |
+| GBP | SAR | reference | 4.8886 |
+| GBP | SEK | reference | 13.4462 |
+| GBP | SGD | reference | 1.6858 |
+| GBP | THB | reference | 44.3193 |
+| GBP | TRY | reference | 66.2506 |
+| GBP | TWD | reference | 42.9516 |
+| GBP | USD | reference | 1.3026 |
+| GBP | ZAR | reference | 22.6618 |
 
 </details>
 
