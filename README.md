@@ -32,33 +32,33 @@ The image is rendered live from the keyless endpoint, so it follows the central 
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-12-04 by Bank of England — 23 rates. Updated 2026-12-07.</summary>
+<summary>Table as text: published 2026-12-07 by Bank of England — 23 rates. Updated 2026-12-08.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
 | GBP | AUD | reference | 1.9721 |
-| GBP | CAD | reference | 1.8474 |
-| GBP | CHF | reference | 1.1059 |
-| GBP | CNY | reference | 8.6655 |
-| GBP | DKK | reference | 8.9606 |
-| GBP | EUR | reference | 1.199 |
-| GBP | HKD | reference | 10.185 |
-| GBP | ILS | reference | 4.277 |
-| GBP | INR | reference | 120.8675 |
-| GBP | JPY | reference | 208.6695 |
-| GBP | KRW | reference | 1713.075 |
-| GBP | MYR | reference | 5.4444 |
-| GBP | NOK | reference | 12.9029 |
-| GBP | NZD | reference | 2.4137 |
-| GBP | PLN | reference | 5.3358 |
-| GBP | SAR | reference | 4.8796 |
-| GBP | SEK | reference | 13.4726 |
-| GBP | SGD | reference | 1.6828 |
-| GBP | THB | reference | 44.1545 |
-| GBP | TRY | reference | 66.2934 |
-| GBP | TWD | reference | 42.952 |
-| GBP | USD | reference | 1.3 |
-| GBP | ZAR | reference | 22.6394 |
+| GBP | CAD | reference | 1.8504 |
+| GBP | CHF | reference | 1.1069 |
+| GBP | CNY | reference | 8.6647 |
+| GBP | DKK | reference | 8.9371 |
+| GBP | EUR | reference | 1.1958 |
+| GBP | HKD | reference | 10.1795 |
+| GBP | ILS | reference | 4.2975 |
+| GBP | INR | reference | 120.4934 |
+| GBP | JPY | reference | 208.3588 |
+| GBP | KRW | reference | 1706.45 |
+| GBP | MYR | reference | 5.4094 |
+| GBP | NOK | reference | 12.8535 |
+| GBP | NZD | reference | 2.4063 |
+| GBP | PLN | reference | 5.2934 |
+| GBP | SAR | reference | 4.8783 |
+| GBP | SEK | reference | 13.4201 |
+| GBP | SGD | reference | 1.6803 |
+| GBP | THB | reference | 44.0107 |
+| GBP | TRY | reference | 66.2889 |
+| GBP | TWD | reference | 42.8256 |
+| GBP | USD | reference | 1.2994 |
+| GBP | ZAR | reference | 22.6019 |
 
 </details>
 
