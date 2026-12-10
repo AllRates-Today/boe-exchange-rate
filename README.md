@@ -32,33 +32,33 @@ The image is rendered live from the keyless endpoint, so it follows the central 
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-12-08 by Bank of England — 23 rates. Updated 2026-12-09.</summary>
+<summary>Table as text: published 2026-12-09 by Bank of England — 23 rates. Updated 2026-12-10.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
-| GBP | AUD | reference | 1.9824 |
-| GBP | CAD | reference | 1.8556 |
-| GBP | CHF | reference | 1.1114 |
-| GBP | CNY | reference | 8.6849 |
-| GBP | DKK | reference | 8.9428 |
-| GBP | EUR | reference | 1.1965 |
-| GBP | HKD | reference | 10.1906 |
-| GBP | ILS | reference | 4.256 |
-| GBP | INR | reference | 120.4084 |
-| GBP | JPY | reference | 209.0102 |
-| GBP | KRW | reference | 1718.5329 |
-| GBP | MYR | reference | 5.39 |
-| GBP | NOK | reference | 12.8416 |
-| GBP | NZD | reference | 2.4069 |
-| GBP | PLN | reference | 5.3343 |
-| GBP | SAR | reference | 4.885 |
-| GBP | SEK | reference | 13.4558 |
-| GBP | SGD | reference | 1.6827 |
-| GBP | THB | reference | 44.0114 |
-| GBP | TRY | reference | 66.4199 |
-| GBP | TWD | reference | 42.895 |
-| GBP | USD | reference | 1.3012 |
-| GBP | ZAR | reference | 22.7161 |
+| GBP | AUD | reference | 1.9754 |
+| GBP | CAD | reference | 1.8634 |
+| GBP | CHF | reference | 1.1141 |
+| GBP | CNY | reference | 8.7115 |
+| GBP | DKK | reference | 8.9642 |
+| GBP | EUR | reference | 1.1994 |
+| GBP | HKD | reference | 10.2166 |
+| GBP | ILS | reference | 4.273 |
+| GBP | INR | reference | 120.815 |
+| GBP | JPY | reference | 210.3349 |
+| GBP | KRW | reference | 1721.3479 |
+| GBP | MYR | reference | 5.3944 |
+| GBP | NOK | reference | 12.8222 |
+| GBP | NZD | reference | 2.401 |
+| GBP | PLN | reference | 5.3336 |
+| GBP | SAR | reference | 4.9001 |
+| GBP | SEK | reference | 13.4741 |
+| GBP | SGD | reference | 1.6861 |
+| GBP | THB | reference | 44.1694 |
+| GBP | TRY | reference | 66.6475 |
+| GBP | TWD | reference | 43.1097 |
+| GBP | USD | reference | 1.305 |
+| GBP | ZAR | reference | 22.6512 |
 
 </details>
 
