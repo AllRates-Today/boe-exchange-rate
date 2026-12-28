@@ -32,7 +32,7 @@ The image is rendered live from the keyless endpoint, so it follows the central 
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-12-23 by Bank of England — 23 rates. Updated 2026-12-24.</summary>
+<summary>Table as text: published 2026-12-23 by Bank of England (the API currently flags this table as stale) — 23 rates. Updated 2026-12-28.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
