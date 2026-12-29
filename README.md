@@ -32,33 +32,33 @@ The image is rendered live from the keyless endpoint, so it follows the central 
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-12-23 by Bank of England (the API currently flags this table as stale) — 23 rates. Updated 2026-12-28.</summary>
+<summary>Table as text: published 2026-12-24 by Bank of England (the API currently flags this table as stale) — 23 rates. Updated 2026-12-29.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
-| GBP | AUD | reference | 1.9635 |
-| GBP | CAD | reference | 1.8336 |
-| GBP | CHF | reference | 1.104 |
-| GBP | CNY | reference | 8.5488 |
-| GBP | DKK | reference | 8.9241 |
-| GBP | EUR | reference | 1.1938 |
-| GBP | HKD | reference | 9.9808 |
-| GBP | ILS | reference | 4.2138 |
-| GBP | INR | reference | 118.263 |
-| GBP | JPY | reference | 206.2375 |
-| GBP | KRW | reference | 1706.3377 |
-| GBP | MYR | reference | 5.3113 |
-| GBP | NOK | reference | 12.7097 |
-| GBP | NZD | reference | 2.3743 |
-| GBP | PLN | reference | 5.2888 |
-| GBP | SAR | reference | 4.7785 |
-| GBP | SEK | reference | 13.409 |
-| GBP | SGD | reference | 1.6585 |
-| GBP | THB | reference | 43.4077 |
-| GBP | TRY | reference | 65.5733 |
-| GBP | TWD | reference | 42.1404 |
-| GBP | USD | reference | 1.2737 |
-| GBP | ZAR | reference | 22.6906 |
+| GBP | AUD | reference | 1.9629 |
+| GBP | CAD | reference | 1.8354 |
+| GBP | CHF | reference | 1.1041 |
+| GBP | CNY | reference | 8.5492 |
+| GBP | DKK | reference | 8.9352 |
+| GBP | EUR | reference | 1.1954 |
+| GBP | HKD | reference | 10.0285 |
+| GBP | ILS | reference | 4.221 |
+| GBP | INR | reference | 118.8893 |
+| GBP | JPY | reference | 207.2372 |
+| GBP | KRW | reference | 1706.5405 |
+| GBP | MYR | reference | 5.321 |
+| GBP | NOK | reference | 12.7138 |
+| GBP | NZD | reference | 2.3739 |
+| GBP | PLN | reference | 5.2865 |
+| GBP | SAR | reference | 4.8001 |
+| GBP | SEK | reference | 13.4198 |
+| GBP | SGD | reference | 1.6615 |
+| GBP | THB | reference | 43.3972 |
+| GBP | TRY | reference | 66.0445 |
+| GBP | TWD | reference | 42.2048 |
+| GBP | USD | reference | 1.2794 |
+| GBP | ZAR | reference | 22.6655 |
 
 </details>
 
